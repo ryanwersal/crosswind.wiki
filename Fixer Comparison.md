@@ -15,69 +15,69 @@ Note that :question: indicates there are outstanding concerns with this fixer th
 
 | Fixer             |        2to3        |        3to2        | Description                                                                |
 | :---------------- | :----------------: | :----------------: | :------------------------------------------------------------------------- |
-| absimport         |        :o2:        | :white_check_mark: | Add future absolute_import to all files that import                        |
-| annotations       |        :o2:        | :white_check_mark: | Removes function annotations                                               |
-| apply             | :white_check_mark: |        :o2:        | Converts apply calls into direct invokes                                   |
-| asserts/unittest  | :white_check_mark: | :white_check_mark: | Replaces deprecated `unittest` methods                                     |
-| basestring/str    | :white_check_mark: | :white_check_mark: | Replaces `basestring` with `str` in `isinstance` calls                     |
-| bitlength         |        :o2:        | :white_check_mark: | Replace `bit_length` with `len(bin())`                                     |
-| bool/nonzero      | :white_check_mark: | :white_check_mark: | Replace `__bool__` methods with `__nonzero__`                              |
-| buffer            | :white_check_mark: | :white_check_mark: | Replace `memoryview` with `buffer`                                         |
-| bytes             |        :o2:        | :white_check_mark: | Replace `bytes` with `str`                                                 |
-| classdecorator    |        :o2:        | :white_check_mark: | Remove class decorators                                                    |
-| collections       |        :o2:        | :white_check_mark: | Replace some `collections` types with `User*` types                        |
-| dctsetcomp        |        :o2:        | :white_check_mark: | Fixes dictcomp/setcomp calls                                               |
-| dict              | :white_check_mark: |        :o2:        | Update various `key`/`value`/`item` APIs on dict                           |
-| division          |        :o2:        | :white_check_mark: | Adds `division` future import if required                                  |
-| except            | :white_check_mark: | :white_check_mark: | Updates `except` clauses as needed                                         |
-| exec              | :white_check_mark: |        :o2:        | Replace `exec` statement with `exec` function                              |
-| execfile          | :white_check_mark: |        :o2:        | Replace `execfile` statement with `exec` function                          |
-| exitfunc          | :white_check_mark: |        :o2:        | Replace `sys.exitfunc` with `atexit` module usage                          |
-| filter            | :white_check_mark: |        :o2:        | Wrap `filter` with `list`                                                  |
-| fullargspec       |        :o2:        | :white_check_mark: | Replace `getfullargspec` with `getargspec`                                 |
-| funcattrs         | :white_check_mark: | :white_check_mark: | Update `f.__x__` to `f.func_x` and back                                    |
-| future            | :white_check_mark: |        :o2:        | Replace `__future__` imports with empty line                               |
-| getcwd            | :white_check_mark: | :white_check_mark: | Replaces `getcwd` with `getcwdu`                                           |
-| has_key           | :white_check_mark: |        :o2:        | Replace `d.has_key(k)` with `k in d`                                       |
-| idioms            | :white_check_mark: |        :o2:        | Update type checking expressions to use `isinstance`                       |
-| import            | :white_check_mark: |        :o2:        | Update local imports to use relative import syntax                         |
-| imports           | :white_check_mark: | :white_check_mark: | Replace standard library imports :question:                                |
-| imports2          | :white_check_mark: | :white_check_mark: | Replace more complicated imports :question:                                |
-| input/raw_input   | :white_check_mark: | :white_check_mark: | Replace `input` with `raw_input` :question:                                |
-| intern            | :white_check_mark: | :white_check_mark: | Replace `sys.intern` with `intern`                                         |
-| isinstance        | :white_check_mark: |        :o2:        | Clean up tuple-based `isinstance` calls if dupes occur due to other fixers |
-| itertools_imports | :white_check_mark: |        :o2:        | Update `itertools` imports                                                 |
-| itertools         | :white_check_mark: | :white_check_mark: | Replace `itertools` calls with built-ins                                   |
-| long/int          | :white_check_mark: | :white_check_mark: | Replace `int` and `long`                                                   |
-| map               | :white_check_mark: |        :o2:        | Wraps `map` calls with `list` unless future `map` is used                  |
-| metaclass         | :white_check_mark: | :white_check_mark: | Replace `(metaclass=X)` with `__metaclass__ = X`                           |
-| methodattrs       | :white_check_mark: | :white_check_mark: | Replace `method.__X__` with `method.in_X`                                  |
-| ne                | :white_check_mark: |        :o2:        | Replace `<>` operator with `!=`                                            |
-| newstyle          |        :o2:        | :white_check_mark: | Replace `class Foo:` with `class Foo(object)`                              |
-| next              | :white_check_mark: | :white_check_mark: | Replace `itr.__next__` with `it.next()`                                    |
-| numliterals       | :white_check_mark: | :white_check_mark: | Fixer for non-base-10 number literals                                      |
-| open              |        :o2:        | :white_check_mark: | Replace `open` with `io.open`                                              |
-| operator          | :white_check_mark: |        :o2:        | Replace `operator` calls to use built-ins                                  |
-| paren             | :white_check_mark: |        :o2:        | Adds missing parens in list comprehensions                                 |
-| print             | :white_check_mark: | :white_check_mark: | Replace `print` function with statement                                    |
-| printfunction     |        :o2:        | :white_check_mark: | Adds `__future__` `print_function` import                                  |
-| raise             | :white_check_mark: | :white_check_mark: | Replace `raise E(V).with_traceback(T)` with `raise E, V, T`                |
-| reduce            | :white_check_mark: | :white_check_mark: | Replace `functools.reduce` with `reduce`                                   |
-| reload            | :white_check_mark: |        :o2:        | Replace `reload` built-in with `importlib.reload`                          |
-| renames           | :white_check_mark: |        :o2:        | Change `sys.maxint` to `sys.maxsize`                                       |
-| repr              | :white_check_mark: |        :o2:        | Replaces ``xyzzy`` with `repr(xyzzy)`                                      |
-| set_literal       | :white_check_mark: | :white_check_mark: | Replace set literal with `set` function calls                              |
-| standarderror     | :white_check_mark: |        :o2:        | Replace `StandardError` with `Exception`                                   |
-| super             |        :o2:        | :white_check_mark: | Replace `super` with `super(self.__class__, self)`                         |
-| sys_exc           | :white_check_mark: |        :o2:        | Replace `sys.exc_*` calls with `exc_info` calls                            |
-| throw             | :white_check_mark: | :white_check_mark: | Replace `g.throw(E(V).with_traceback(T))` with `g.throw(E, V, T)`          |
-| tuple_params      | :white_check_mark: |        :o2:        | Replace params declared as `tuple` with unpacking in method body           |
-| types             | :white_check_mark: |        :o2:        | Replaces `type` module lookups                                             |
-| unicode           | :white_check_mark: |        :o2:        | Various unicode fixes (unicode literals, unicode format specifier)         |
-| unpacking         |        :o2:        | :white_check_mark: | Update unpacking :question:                                                |
-| urllib            | :white_check_mark: |        :o2:        | Replace `urllib` imports/calls                                             |
-| with              |        :o2:        | :white_check_mark: | Add `__future__` `with_statement`                                          |
-| ws_comma          | :white_check_mark: |        :o2:        | Fixes whitespace before commas/colons used in collections, args, etc       |
-| xrange            | :white_check_mark: |        :o2:        | Replace `xrange` with `range`                                              |
-| xreadlines        | :white_check_mark: |        :o2:        | Replace `xreadlines` with  iterating over the actual iterable              |
-| zip               | :white_check_mark: |        :o2:        | Wrap `zip` calls with `list` unless `future_builtins` used                 |
+| absimport         |        :x:         | :heavy_check_mark: | Add future absolute_import to all files that import                        |
+| annotations       |        :x:         | :heavy_check_mark: | Removes function annotations                                               |
+| apply             | :heavy_check_mark: |        :x:         | Converts apply calls into direct invokes                                   |
+| asserts/unittest  | :heavy_check_mark: | :heavy_check_mark: | Replaces deprecated `unittest` methods                                     |
+| basestring/str    | :heavy_check_mark: | :heavy_check_mark: | Replaces `basestring` with `str` in `isinstance` calls                     |
+| bitlength         |        :x:         | :heavy_check_mark: | Replace `bit_length` with `len(bin())`                                     |
+| bool/nonzero      | :heavy_check_mark: | :heavy_check_mark: | Replace `__bool__` methods with `__nonzero__`                              |
+| buffer            | :heavy_check_mark: | :heavy_check_mark: | Replace `memoryview` with `buffer`                                         |
+| bytes             |        :x:         | :heavy_check_mark: | Replace `bytes` with `str`                                                 |
+| classdecorator    |        :x:         | :heavy_check_mark: | Remove class decorators                                                    |
+| collections       |        :x:         | :heavy_check_mark: | Replace some `collections` types with `User*` types                        |
+| dctsetcomp        |        :x:         | :heavy_check_mark: | Fixes dictcomp/setcomp calls                                               |
+| dict              | :heavy_check_mark: |        :x:         | Update various `key`/`value`/`item` APIs on dict                           |
+| division          |        :x:         | :heavy_check_mark: | Adds `division` future import if required                                  |
+| except            | :heavy_check_mark: | :heavy_check_mark: | Updates `except` clauses as needed                                         |
+| exec              | :heavy_check_mark: |        :x:         | Replace `exec` statement with `exec` function                              |
+| execfile          | :heavy_check_mark: |        :x:         | Replace `execfile` statement with `exec` function                          |
+| exitfunc          | :heavy_check_mark: |        :x:         | Replace `sys.exitfunc` with `atexit` module usage                          |
+| filter            | :heavy_check_mark: |        :x:         | Wrap `filter` with `list`                                                  |
+| fullargspec       |        :x:         | :heavy_check_mark: | Replace `getfullargspec` with `getargspec`                                 |
+| funcattrs         | :heavy_check_mark: | :heavy_check_mark: | Update `f.__x__` to `f.func_x` and back                                    |
+| future            | :heavy_check_mark: |        :x:         | Replace `__future__` imports with empty line                               |
+| getcwd            | :heavy_check_mark: | :heavy_check_mark: | Replaces `getcwd` with `getcwdu`                                           |
+| has_key           | :heavy_check_mark: |        :x:         | Replace `d.has_key(k)` with `k in d`                                       |
+| idioms            | :heavy_check_mark: |        :x:         | Update type checking expressions to use `isinstance`                       |
+| import            | :heavy_check_mark: |        :x:         | Update local imports to use relative import syntax                         |
+| imports           | :heavy_check_mark: | :heavy_check_mark: | Replace standard library imports :question:                                |
+| imports2          | :heavy_check_mark: | :heavy_check_mark: | Replace more complicated imports :question:                                |
+| input/raw_input   | :heavy_check_mark: | :heavy_check_mark: | Replace `input` with `raw_input` :question:                                |
+| intern            | :heavy_check_mark: | :heavy_check_mark: | Replace `sys.intern` with `intern`                                         |
+| isinstance        | :heavy_check_mark: |        :x:         | Clean up tuple-based `isinstance` calls if dupes occur due to other fixers |
+| itertools_imports | :heavy_check_mark: |        :x:         | Update `itertools` imports                                                 |
+| itertools         | :heavy_check_mark: | :heavy_check_mark: | Replace `itertools` calls with built-ins                                   |
+| long/int          | :heavy_check_mark: | :heavy_check_mark: | Replace `int` and `long`                                                   |
+| map               | :heavy_check_mark: |        :x:         | Wraps `map` calls with `list` unless future `map` is used                  |
+| metaclass         | :heavy_check_mark: | :heavy_check_mark: | Replace `(metaclass=X)` with `__metaclass__ = X`                           |
+| methodattrs       | :heavy_check_mark: | :heavy_check_mark: | Replace `method.__X__` with `method.in_X`                                  |
+| ne                | :heavy_check_mark: |        :x:         | Replace `<>` operator with `!=`                                            |
+| newstyle          |        :x:         | :heavy_check_mark: | Replace `class Foo:` with `class Foo(object)`                              |
+| next              | :heavy_check_mark: | :heavy_check_mark: | Replace `itr.__next__` with `it.next()`                                    |
+| numliterals       | :heavy_check_mark: | :heavy_check_mark: | Fixer for non-base-10 number literals                                      |
+| open              |        :x:         | :heavy_check_mark: | Replace `open` with `io.open`                                              |
+| operator          | :heavy_check_mark: |        :x:         | Replace `operator` calls to use built-ins                                  |
+| paren             | :heavy_check_mark: |        :x:         | Adds missing parens in list comprehensions                                 |
+| print             | :heavy_check_mark: | :heavy_check_mark: | Replace `print` function with statement                                    |
+| printfunction     |        :x:         | :heavy_check_mark: | Adds `__future__` `print_function` import                                  |
+| raise             | :heavy_check_mark: | :heavy_check_mark: | Replace `raise E(V).with_traceback(T)` with `raise E, V, T`                |
+| reduce            | :heavy_check_mark: | :heavy_check_mark: | Replace `functools.reduce` with `reduce`                                   |
+| reload            | :heavy_check_mark: |        :x:         | Replace `reload` built-in with `importlib.reload`                          |
+| renames           | :heavy_check_mark: |        :x:         | Change `sys.maxint` to `sys.maxsize`                                       |
+| repr              | :heavy_check_mark: |        :x:         | Replaces ``xyzzy`` with `repr(xyzzy)`                                      |
+| set_literal       | :heavy_check_mark: | :heavy_check_mark: | Replace set literal with `set` function calls                              |
+| standarderror     | :heavy_check_mark: |        :x:         | Replace `StandardError` with `Exception`                                   |
+| super             |        :x:         | :heavy_check_mark: | Replace `super` with `super(self.__class__, self)`                         |
+| sys_exc           | :heavy_check_mark: |        :x:         | Replace `sys.exc_*` calls with `exc_info` calls                            |
+| throw             | :heavy_check_mark: | :heavy_check_mark: | Replace `g.throw(E(V).with_traceback(T))` with `g.throw(E, V, T)`          |
+| tuple_params      | :heavy_check_mark: |        :x:         | Replace params declared as `tuple` with unpacking in method body           |
+| types             | :heavy_check_mark: |        :x:         | Replaces `type` module lookups                                             |
+| unicode           | :heavy_check_mark: |        :x:         | Various unicode fixes (unicode literals, unicode format specifier)         |
+| unpacking         |        :x:         | :heavy_check_mark: | Update unpacking :question:                                                |
+| urllib            | :heavy_check_mark: |        :x:         | Replace `urllib` imports/calls                                             |
+| with              |        :x:         | :heavy_check_mark: | Add `__future__` `with_statement`                                          |
+| ws_comma          | :heavy_check_mark: |        :x:         | Fixes whitespace before commas/colons used in collections, args, etc       |
+| xrange            | :heavy_check_mark: |        :x:         | Replace `xrange` with `range`                                              |
+| xreadlines        | :heavy_check_mark: |        :x:         | Replace `xreadlines` with  iterating over the actual iterable              |
+| zip               | :heavy_check_mark: |        :x:         | Wrap `zip` calls with `list` unless `future_builtins` used                 |
