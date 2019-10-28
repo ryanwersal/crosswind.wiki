@@ -17,7 +17,7 @@ Note that :question: indicates there are outstanding concerns with this fixer th
 | :---------------- | :----------------: | :----------------: | :------------------------------------------------------------------------- |
 | absimport         |   :interrobang:    | :heavy_check_mark: | Add future absolute_import to all files that import                        |
 | annotations       |   :interrobang:    | :heavy_check_mark: | Removes function annotations                                               |
-| apply             | :heavy_check_mark: |   :interrobang:    | Converts apply calls into direct invokes                                   |
+| apply             | :heavy_check_mark: | :heavy_minus_sign: | Converts apply calls into direct invokes                                   |
 | asserts/unittest  | :heavy_check_mark: | :heavy_check_mark: | Replaces deprecated `unittest` methods                                     |
 | basestring/str    | :heavy_check_mark: | :heavy_check_mark: | Replaces `basestring` with `str` in `isinstance` calls                     |
 | bitlength         |   :interrobang:    | :heavy_check_mark: | Replace `bit_length` with `len(bin())`                                     |
@@ -27,12 +27,12 @@ Note that :question: indicates there are outstanding concerns with this fixer th
 | classdecorator    |   :interrobang:    | :heavy_check_mark: | Remove class decorators                                                    |
 | collections       |   :interrobang:    | :heavy_check_mark: | Replace some `collections` types with `User*` types                        |
 | dctsetcomp        |   :interrobang:    | :heavy_check_mark: | Fixes dictcomp/setcomp calls                                               |
-| dict              | :heavy_check_mark: |   :interrobang:    | Update various `key`/`value`/`item` APIs on dict                           |
+| dict              | :heavy_check_mark: |        :x:         | Update various `key`/`value`/`item` APIs on dict                           |
 | division          |   :interrobang:    | :heavy_check_mark: | Adds `division` future import if required                                  |
 | except            | :heavy_check_mark: | :heavy_check_mark: | Updates `except` clauses as needed                                         |
-| exec              | :heavy_check_mark: |   :interrobang:    | Replace `exec` statement with `exec` function                              |
-| execfile          | :heavy_check_mark: |   :interrobang:    | Replace `execfile` statement with `exec` function                          |
-| exitfunc          | :heavy_check_mark: |   :interrobang:    | Replace `sys.exitfunc` with `atexit` module usage                          |
+| exec              | :heavy_check_mark: | :heavy_minus_sign: | Replace `exec` statement with `exec` function                              |
+| execfile          | :heavy_check_mark: |        :x:         | Replace `execfile` statement with `exec` function                          |
+| exitfunc          | :heavy_check_mark: | :heavy_minus_sign: | Replace `sys.exitfunc` with `atexit` module usage                          |
 | filter            | :heavy_check_mark: |   :interrobang:    | Wrap `filter` with `list`                                                  |
 | fullargspec       |   :interrobang:    | :heavy_check_mark: | Replace `getfullargspec` with `getargspec`                                 |
 | funcattrs         | :heavy_check_mark: | :heavy_check_mark: | Update `f.__x__` to `f.func_x` and back                                    |
