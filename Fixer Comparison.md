@@ -71,7 +71,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | unicode           | :heavy_check_mark: | :heavy_minus_sign: | Various unicode fixes (unicode literals, unicode format specifier); fix_str in 3to2 handles this |
 | unpacking         | :heavy_minus_sign: | :heavy_check_mark: | Update unpacking                                                                                 |
 | urllib            | :heavy_check_mark: |        :x:         | Replace `urllib` imports/calls                                                                   |
-| with              | :heavy_minus_mark: |     :recycle:      | Add `__future__` `with_statement`                                                                |
+| with              | :heavy_minus_sign: |     :recycle:      | Add `__future__` `with_statement`                                                                |
 | ws_comma          | :heavy_check_mark: | :heavy_minus_sign: | Fixes whitespace before commas/colons used in collections, args, etc                             |
 | xrange            | :heavy_check_mark: |        :x:         | Replace `xrange` with `range`                                                                    |
 | xreadlines        | :heavy_check_mark: |        :x:         | Replace `xreadlines` with  iterating over the actual iterable                                    |
