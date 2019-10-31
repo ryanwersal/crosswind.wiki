@@ -54,7 +54,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | open              | :heavy_minus_sign: | :heavy_check_mark: | Replace `open` with `io.open`                                                                    |
 | operator          | :heavy_check_mark: |        :x:         | Replace `operator` calls to use built-ins                                                        |
 | paren             | :heavy_check_mark: | :heavy_minus_sign: | Adds missing parens in list comprehensions                                                       |
-| print             | :heavy_check_mark: | :heavy_check_mark: | Replace `print` function with statement                                                          |
+| print             | :heavy_check_mark: | :heavy_minus_sign: | Replace `print` function with statement                                                          |
 | printfunction     | :heavy_minus_sign: | :heavy_check_mark: | Adds `__future__` `print_function` import                                                        |
 | raise             | :heavy_check_mark: | :heavy_check_mark: | Replace `raise E(V).with_traceback(T)` with `raise E, V, T`                                      |
 | reduce            | :heavy_check_mark: | :heavy_check_mark: | Replace `functools.reduce` with `reduce`                                                         |
@@ -73,7 +73,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | urllib            | :heavy_check_mark: |        :x:         | Replace `urllib` imports/calls                                                                   |
 | with              | :heavy_minus_sign: | :heavy_minus_sign: | Add `__future__` `with_statement`                                                                |
 | ws_comma          | :heavy_check_mark: | :heavy_minus_sign: | Fixes whitespace before commas/colons used in collections, args, etc                             |
-| xrange            | :heavy_check_mark: |        :x:         | Replace `xrange` with `range`                                                                    |
+| xrange/range      | :heavy_check_mark: | :heavy_check_mark: | Replace `xrange` with `range`                                                                    |
 | xreadlines        | :heavy_check_mark: | :heavy_minus_sign: | Replace `xreadlines` with  iterating over the actual iterable                                    |
 | zip               | :heavy_check_mark: | :heavy_minus_sign: | Wrap `zip` calls with `list` unless `future_builtins` used                                       |
 
