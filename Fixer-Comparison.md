@@ -74,7 +74,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | with              | :heavy_minus_sign: |     :recycle:      | Add `__future__` `with_statement`                                                                |
 | ws_comma          | :heavy_check_mark: | :heavy_minus_sign: | Fixes whitespace before commas/colons used in collections, args, etc                             |
 | xrange            | :heavy_check_mark: |        :x:         | Replace `xrange` with `range`                                                                    |
-| xreadlines        | :heavy_check_mark: |        :x:         | Replace `xreadlines` with  iterating over the actual iterable                                    |
+| xreadlines        | :heavy_check_mark: | :heavy_minus_sign: | Replace `xreadlines` with  iterating over the actual iterable                                    |
 | zip               | :heavy_check_mark: | :heavy_minus_sign: | Wrap `zip` calls with `list` unless `future_builtins` used                                       |
 
 |       Symbol       | Meaning                                                      |
