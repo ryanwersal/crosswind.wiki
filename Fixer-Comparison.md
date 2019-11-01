@@ -15,13 +15,13 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | apply             | :heavy_check_mark: | :heavy_minus_sign: | Converts apply calls into direct invokes                                                         |
 | asserts/unittest  | :heavy_check_mark: | :heavy_check_mark: | Replaces deprecated `unittest` methods                                                           |
 | basestring/str    | :heavy_check_mark: | :heavy_check_mark: | Replaces `basestring` with `str` in `isinstance` calls                                           |
-| bitlength         | :heavy_minus_sign: |     :recycle:      | Replace `bit_length` with `len(bin())`                                                           |
+| bitlength         | :heavy_minus_sign: | :heavy_minus_sign: | Replace `bit_length` with `len(bin())`                                                           |
 | bool/nonzero      | :heavy_check_mark: | :heavy_check_mark: | Replace `__bool__` methods with `__nonzero__`                                                    |
 | buffer            | :heavy_check_mark: | :heavy_check_mark: | Replace `memoryview` with `buffer`                                                               |
 | bytes             | :heavy_minus_sign: | :heavy_check_mark: | Replace `bytes` with `str`                                                                       |
-| classdecorator    | :heavy_minus_sign: |     :recycle:      | Remove class decorators                                                                          |
+| classdecorator    | :heavy_minus_sign: | :heavy_minus_sign: | Remove class decorators                                                                          |
 | collections       |        :x:         | :heavy_check_mark: | Replace some `collections` types with `User*` types                                              |
-| dctsetcomp        | :heavy_minus_sign: |     :recycle:      | Fixes dictionary and set comprehensions                                                          |
+| dctsetcomp        | :heavy_minus_sign: | :heavy_minus_sign: | Fixes dictionary and set comprehensions                                                          |
 | dict              | :heavy_check_mark: |        :x:         | Update various `key`/`value`/`item` APIs on dict                                                 |
 | division          | :heavy_minus_sign: | :heavy_check_mark: | Adds `division` future import if required                                                        |
 | except            | :heavy_check_mark: | :heavy_check_mark: | Updates `except` clauses as needed                                                               |
