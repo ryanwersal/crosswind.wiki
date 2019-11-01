@@ -20,7 +20,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | buffer            | :heavy_check_mark: | :heavy_check_mark: | Replace `memoryview` with `buffer`                                                               |
 | bytes             | :heavy_minus_sign: | :heavy_check_mark: | Replace `bytes` with `str`                                                                       |
 | classdecorator    | :heavy_minus_sign: | :heavy_minus_sign: | Remove class decorators                                                                          |
-| collections       |        :x:         | :heavy_check_mark: | Replace some `collections` types with `User*` types                                              |
+| collections       | :heavy_check_mark: | :heavy_check_mark: | Replace some `collections` types with `User*` types                                              |
 | dctsetcomp        | :heavy_minus_sign: | :heavy_minus_sign: | Fixes dictionary and set comprehensions                                                          |
 | dict              | :heavy_check_mark: |        :x:         | Update various `key`/`value`/`item` APIs on dict                                                 |
 | division          | :heavy_minus_sign: | :heavy_check_mark: | Adds `division` future import if required                                                        |
@@ -29,7 +29,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | execfile          | :heavy_check_mark: |        :x:         | Replace `execfile` statement with `exec` function                                                |
 | exitfunc          | :heavy_check_mark: | :heavy_minus_sign: | Replace `sys.exitfunc` with `atexit` module usage                                                |
 | filter            | :heavy_check_mark: | :heavy_minus_sign: | Wrap `filter` with `list`                                                                        |
-| fullargspec       |        :x:         | :heavy_check_mark: | Replace `getfullargspec` with `getargspec`                                                       |
+| fullargspec       | :heavy_check_mark: | :heavy_check_mark: | Replace `getfullargspec` with `getargspec`                                                       |
 | funcattrs         | :heavy_check_mark: | :heavy_check_mark: | Update `f.__x__` to `f.func_x` and back                                                          |
 | future            | :heavy_check_mark: | :heavy_minus_sign: | Replace `__future__` imports with empty line                                                     |
 | getcwd            | :heavy_check_mark: | :heavy_check_mark: | Replaces `getcwd` with `getcwdu`                                                                 |
