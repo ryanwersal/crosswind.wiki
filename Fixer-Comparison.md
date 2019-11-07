@@ -62,7 +62,7 @@ that we're only allowing 3to2 to get one back to Python 2.7).
 | renames           | :heavy_check_mark: | :heavy_minus_sign: | Change `sys.maxint` to `sys.maxsize`                                                             |
 | repr              | :heavy_check_mark: | :heavy_minus_sign: | Replaces ``xyzzy`` with `repr(xyzzy)`                                                            |
 | set_literal       | :heavy_check_mark: | :heavy_check_mark: | Replace set literal with `set` function calls                                                    |
-| standarderror     | :heavy_check_mark: |        :x:         | Replace `StandardError` with `Exception`                                                         |
+| standarderror     | :heavy_check_mark: | :heavy_minus_sign: | Replace `StandardError` with `Exception`                                                         |
 | super             |        :x:         | :heavy_check_mark: | Replace `super` with `super(self.__class__, self)`                                               |
 | sys_exc           | :heavy_check_mark: | :heavy_minus_sign: | Replace `sys.exc_*` calls with `exc_info` calls                                                  |
 | throw             | :heavy_check_mark: | :heavy_check_mark: | Replace `g.throw(E(V).with_traceback(T))` with `g.throw(E, V, T)`                                |
